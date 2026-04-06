@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Studio Linguistico</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Cormorant+Garamond:wght@500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Italiano + Portugues</p>
+          <h1>Analise palavras e expressoes com clareza, beleza e ritmo.</h1>
+          <p class="subtitle">
+            Digite uma palavra, frase ou expressao em italiano ou portugues e
+            veja a resposta organizada em um painel elegante com pronuncia,
+            sintese, analise gramatical e exemplos.
+          </p>
+        </div>
+        <div class="hero-card">
+          <span class="hero-badge">Layout pastel</span>
+          <p>
+            Interface leve, moderna e pensada para estudo, consulta rapida e
+            apresentacao didatica.
+          </p>
+        </div>
+      </header>
+
+      <main class="app-grid">
+        <section class="input-panel glass-card">
+          <div class="panel-header">
+            <p class="panel-label">Entrada</p>
+            <h2>Escreva seu termo</h2>
+          </div>
+
+          <form id="analysis-form" class="analysis-form">
+            <label class="field-label" for="term-input">
+              Palavra, frase ou expressao
+            </label>
+            <textarea
+              id="term-input"
+              name="term"
+              rows="4"
+              placeholder="Ex.: il problema"
+            >il problema</textarea>
+
+            <div class="actions">
+              <button type="submit" class="primary-button">Gerar analise</button>
+              <button type="button" id="example-button" class="secondary-button">
+                Usar exemplo
+              </button>
+            </div>
+          </form>
+
+          <div class="tips">
+            <p class="tips-title">Sugestoes</p>
+            <div class="chip-row">
+              <button class="chip" data-term="il problema">il problema</button>
+              <button class="chip" data-term="il sistema">il sistema</button>
+              <button class="chip" data-term="tranquillo">tranquillo</button>
+              <button class="chip" data-term="bom dia">bom dia</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="result-panel">
+          <article class="result-hero glass-card">
+            <div>
+              <p class="panel-label">Resposta</p>
+              <h2 id="result-title">il problema</h2>
+            </div>
+            <p id="result-language" class="language-pill">Italiano detectado</p>
+          </article>
+
+          <div class="sections">
+            <section class="content-card glass-card">
+              <div class="section-heading">
+                <div class="section-heading-copy">
+                  <span class="section-index">PARTE 1</span>
+                  <h3>Pronuncia</h3>
+                </div>
+                <button type="button" id="play-button" class="play-button">
+                  PLAY
+                </button>
+              </div>
+              <div id="pronuncia-content" class="rich-content"></div>
+            </section>
+
+            <section class="content-card glass-card">
+              <div class="section-heading">
+                <span class="section-index">PARTE 2</span>
+                <h3>Sintesi</h3>
+              </div>
+              <div id="sintesi-content" class="rich-content"></div>
+            </section>
+
+            <section class="content-card glass-card">
+              <div class="section-heading">
+                <span class="section-index">PARTE 3</span>
+                <h3>Analisi grammaticale</h3>
+              </div>
+              <div id="grammatica-content" class="rich-content"></div>
+            </section>
+
+            <section class="content-card glass-card">
+              <div class="section-heading">
+                <span class="section-index">PARTE 4</span>
+                <h3>Esempi di frase</h3>
+              </div>
+              <div id="esempi-content" class="rich-content"></div>
+            </section>
+
+            <section class="content-card glass-card sources-card">
+              <div class="section-heading">
+                <span class="section-index">BASE</span>
+                <h3>Base de conhecimento</h3>
+              </div>
+              <div class="rich-content knowledge-grid">
+                <div class="sub-card">
+                  <h4>Gramaticas de referencia</h4>
+                  <ul>
+                    <li><strong>Grande grammatica italiana di consultazione</strong>, organizada por Lorenzo Renzi, Giampaolo Salvi e Anna Cardinaletti — gramatica cientifica ampla e rigorosa, muito usada em universidades.</li>
+                    <li><strong>Grammatica italiana</strong>, de Luca Serianni com colaboracao de Alberto Castelvecchi — referencia academica central e muito adotada nos licei e na formacao de professores.</li>
+                  </ul>
+                </div>
+
+                <div class="sub-card">
+                  <h4>Linguistica e norma</h4>
+                  <ul>
+                    <li><strong>Italiano</strong>, de Luca Serianni e Pietro Trifone — obra de referencia para historia e estrutura da lingua.</li>
+                    <li>Os trabalhos de <strong>Tullio De Mauro</strong>, especialmente o <strong>GRADIT</strong> e seus estudos de sociolinguistica e politica linguistica, orientam a camada lexical e normativa.</li>
+                  </ul>
+                </div>
+
+                <div class="sub-card">
+                  <h4>Dicionarios normativos</h4>
+                  <ul>
+                    <li><strong>Vocabolario della lingua italiana</strong> — com destaque para <strong>Zingarelli</strong> e <strong>Devoto-Oli</strong> como referencias prestigiadas para uso corrente e academico.</li>
+                    <li><strong>GRADIT</strong>, de Tullio De Mauro — referencia cientifica para questoes lexicais e uso.</li>
+                  </ul>
+                </div>
+
+                <div class="sub-card">
+                  <h4>Instituicao de referencia</h4>
+                  <ul>
+                    <li><strong>Accademia della Crusca</strong>, em Florenca — autoridade central sobre norma e uso da lingua italiana, com consultas publicas e publicacoes cientificas acessiveis online.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
